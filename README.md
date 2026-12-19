@@ -36,9 +36,11 @@ Through an independent EU and global B2B practice (Native German, Fluent English
 
 ---
 
-## SeekingSota (Press, Music & Weekly Column)
+## SeekingSota
 
-My creative house at [seekingsota.com](https://seekingsota.com/) unites **SeekingSota Press** ([*Modernist Human*](https://www.modernisthuman.com/) and weekly post-boilerplate engineering leadership essays on [Substack](https://seekingsota.substack.com/)) with **SeekingSota Music** ([developer-folklore concept albums](https://seekingsota.com/music/)).
+> **Systems of causality. Artifacts of human choice.**
+
+I run [SeekingSota](https://seekingsota.com/) ([Studio Practice](https://seekingsota.com/studio/)). The studio produces the Exhibition Trilogy, numbered collector editions, the five-volume *Modernist Human* library, the Rust WASM Harmonic Console, and weekly engineering dispatches on [Substack](https://seekingsota.substack.com/).
 
 ---
 
