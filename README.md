@@ -36,14 +36,6 @@ Through an independent EU and global B2B practice (Native German, Fluent English
 
 ---
 
-## SeekingSota
-
-> **Systems of causality. Artifacts of human choice.**
-
-I run [SeekingSota](https://seekingsota.com/) ([Studio Practice](https://seekingsota.com/studio/)). The studio produces the Exhibition Trilogy, numbered collector editions, the five-volume *Modernist Human* library, the Rust WASM Harmonic Console, and weekly engineering dispatches on [Substack](https://seekingsota.substack.com/).
-
----
-
 ## More from Stefan Wiest
 
 - **Website & Advisory:** [stefanwiest.de](https://www.stefanwiest.de) · [Advisory](https://www.stefanwiest.de/advisory/) · [Work](https://www.stefanwiest.de/work/)
